@@ -1,37 +1,38 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CoreS3 Lite Robot — a desktop robot that talks, with its brain on your computer</title>
 <meta name="description" content="A desktop robot built around the ready-to-use M5Stack CoreS3 Lite board: it listens, replies with speech, displays captions, and understands photos. Its brain runs on your computer (Whisper, Claude through your subscription, and local speech), with no paid API. The server is ready and measured; the board is still on its way.">
 <meta property="og:title" content="CoreS3 Lite Robot — a desktop robot that talks">
 <meta property="og:description" content="A ready-to-use board on your desk, with its brain on your computer: it listens, speaks, displays captions, and understands photos, with no paid API.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-/guia/assets/banner-en.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-robo-cores3-lite/guia/assets/../capa/capa.png">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-robo-cores3-lite/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-robo-cores3-lite/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-robo-cores3-lite/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --ok:#7CE0C6; --warm:#F2B45C; --bad:#F0918A;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --ok:#6C67BD; --warm:#AA85B1; --bad:#F0918A;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     --ok:#0E6B55; --warm:#8F520A; --bad:#A83426;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
-  body.light .btn{background:#FACC15}
+  body.light pre .k{color:#aa85b1}
+  body.light .btn{background:#6C67BD}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -58,7 +59,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:900px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -95,7 +96,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere;font-size:.88em}
-  .step .b{width:46px;height:46px;border-radius:12px;background:#FACC15;color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:#6C67BD;color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -151,7 +152,7 @@
     <a class="sec" href="#tecnico">Kit (technical)</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/robo-cores3-lite" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-robo-cores3-lite" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -170,17 +171,17 @@
       <p class="lead">You want to talk to a machine without paying an API fee for every question and without your voice recording leaving home. The <strong>M5Stack CoreS3 Lite Robot</strong> uses a ready-to-use R$ 256 (Brazilian reais; list price US$ 44.90) board to listen and speak; a server on your PC transcribes your speech and generates the voice right there, then asks Claude for a reply through your subscription (the monthly plan you already pay for). The server is ready and measured; the board has not arrived yet.</p>
       <div class="cta">
         <a class="btn" href="#ideia">Understand it in 5 minutes</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/robo-cores3-lite" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-robo-cores3-lite" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="Banner: A talking robot. A ready-to-use board on the desk, with its brain on your computer"><figcaption style="padding:10px 14px;font-size:.85rem;color:var(--mut);background:var(--card)">Illustrative artwork. The board has not arrived yet: today the server listens, replies, and sees the photo; it has been tested with recordings.</figcaption></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner: A talking robot. A ready-to-use board on the desk, with its brain on your computer"><figcaption style="padding:10px 14px;font-size:.85rem;color:var(--mut);background:var(--card)">Illustrative artwork. The board has not arrived yet: today the server listens, replies, and sees the photo; it has been tested with recordings.</figcaption></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">In short</span>
   <p>This is an open project for building a desktop robot that talks by voice: you hold your finger on the screen, speak, and it replies aloud with the text on screen. It can also look through its camera. Its body is a ready-to-use M5Stack CoreS3 Lite board (a 5 cm square with a screen, camera, microphones, and speaker, with no soldering). Its “brain” runs through your computer: it transcribes speech and generates the voice there, then asks Claude for a reply through your subscription, with no per-question fee. The server is ready and measured; the board has not arrived yet, so the complete robot has not been tested.</p>
-  <figure><img src="../assets/banner-grade-en.jpg" alt="Banner with six cards: ready-to-use board with no soldering, listens and replies with speech, captions on screen, understands photos through the camera, brain on your computer, open source" loading="lazy"><figcaption style="padding:10px 14px;font-size:.85rem;color:var(--mut);background:var(--card)">Illustrative artwork.</figcaption></figure>
+  <figure><img src="../assets/../capa/capa.png" alt="Banner with six cards: ready-to-use board with no soldering, listens and replies with speech, captions on screen, understands photos through the camera, brain on your computer, open source" loading="lazy"><figcaption style="padding:10px 14px;font-size:.85rem;color:var(--mut);background:var(--card)">Illustrative artwork.</figcaption></figure>
 </div></section>
 
 <section id="video"><div class="wrap">
@@ -337,7 +338,7 @@ VOZ_REF=<span class="s">~/path/to/your-voice.wav</span></pre></div>
   <div class="step"><div class="b">1</div><div>
     <h3>Download the project</h3>
     <p>Everything stays in the repository folder.</p>
-<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/robo-cores3-lite</span>
+<pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-robo-cores3-lite</span>
 <span class="k">cd</span> robo-cores3-lite</pre>
   </div></div>
 
@@ -426,7 +427,7 @@ VOZ_REF=<span class="s">~/path/to/your-voice.wav</span></pre></div>
   <div class="wrap">
     <div class="pill">M5Stack CoreS3 Lite</div><div class="pill">ESP32-S3 · Arduino</div><div class="pill">Python · Whisper</div><div class="pill">claude -p (subscription)</div><div class="pill">Chatterbox</div>
     <p style="margin-top:18px">CoreS3 Lite Robot · open research and education project ·
-      <a href="https://github.com/linnoff88-dev/robo-cores3-lite">linnoff88-dev/robo-cores3-lite</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-robo-cores3-lite">linnoff88-dev/robo-cores3-lite</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

@@ -130,7 +130,7 @@ Cuidados com a XIAO, lidos na wiki da Seeed:
   Nêo foi verificado se existe palavra em português. Entra como decisêo, nêo como tarefa.
 - **Olhos (opcional, fora da fase 1):** um LED RGB endereçável atrás de uma parede fina na face da frente, ou uma tela
   OLED de 0,96" por I²C. Os pinos D4, D5 e D6 ficam reservados para isso.
-- **Cores sugeridas:** casca preta e botêo amarelo, as cores da marca (`#0c0c10` e `#FACC15`).
+- **Cores sugeridas:** casca preta e botêo amarelo, as cores da marca (`#0a0a14` e `#FACC15`).
 
 ## 8. Energia: USB-C, sempre no cabo
 

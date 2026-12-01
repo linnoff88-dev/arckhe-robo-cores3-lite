@@ -12,12 +12,12 @@ lives6: feito https://www.youtube.com/watch?v=ckhcNbClXNs
 
 | Idioma | URL |
 |---|---|
-| PT | https://linnoff88-dev.github.io/arckhe-/guia/ |
-| EN | https://linnoff88-dev.github.io/arckhe-/guia/en/ |
-| ES | https://linnoff88-dev.github.io/arckhe-/guia/es/ |
+| PT | https://linnoff88-dev.github.io/arckhe-robo-cores3-lite/guia/ |
+| EN | https://linnoff88-dev.github.io/arckhe-robo-cores3-lite/guia/en/ |
+| ES | https://linnoff88-dev.github.io/arckhe-robo-cores3-lite/guia/es/ |
 
 - As três responderam 200 em 15/11/2026 às 02:01 (e a raiz, que redireciona para `guia/`).
-- Repo: https://github.com/linnoff88-dev/robo-cores3-lite · commit do guia `27ba4c8`.
+- Repo: https://github.com/linnoff88-dev/arckhe-robo-cores3-lite · commit do guia `27ba4c8`.
 - O guia tem a marca `<!-- VIDEO: entra o explicavideo do projeto quando publicado -->` nos 3 idiomas, logo
   depois do `#resumo`: o vídeo do lives6 entra ali (e uma linha "🎬 Vídeo:" nos 3 READMEs).
 - Revisor independente: 6 rodadas (6, 6, 7, 7, 7 reprovado; 6ª aprovado, nota 8), notas em

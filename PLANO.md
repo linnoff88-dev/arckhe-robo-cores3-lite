@@ -121,7 +121,7 @@ Só com a ordem do Nei: criar o repo `linnoff88-dev/robo-cores3-lite`, primeiro 
 (skill `projetos-landing-guia`, PT + `/en/` + `/es/`, traduçêo pelo `ARCKHÉ-traduz`), portal.
 
 Pronto quando:
-- O guia abre em `https://linnoff88-dev.github.io/arckhe-/guia/` nos três idiomas.
+- O guia abre em `https://linnoff88-dev.github.io/arckhe-robo-cores3-lite/guia/` nos três idiomas.
 - O revisor independente deu nota e a nota está registrada.
 - O README tem a seçêo "O processo, do início ao fim" batendo com o que foi feito.
 - O push entrou no `origin`. O Vercel nêo é conferido.
