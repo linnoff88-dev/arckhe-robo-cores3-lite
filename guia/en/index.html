@@ -264,7 +264,7 @@
     <div class="card corpo"><img src="../assets/corpos/giratoria.jpg" alt="Rotating base with two servos and the CoreS3 Lite on top" loading="lazy"><h3>5. Head that turns toward whoever is speaking</h3><p>Two servos: the board finds your face and the base turns to look at you. The cheapest and safest first step.</p></div>
     <div class="card corpo"><img src="../assets/corpos/jardim.jpg" alt="Garden cart with a water reservoir and the CoreS3 Lite on a mast" loading="lazy"><h3>6. Balcony gardener</h3><p>“Water the basil.” The AI sees which pot is dry; the cart goes to it and turns on the pump for a few seconds.</p></div>
   </div>
-  <p class="sub" style="margin-top:18px">Suggested order: 5 → 2 → 3 or 1 → 4 or 6. Full text, with a drawing of each one, at <a href="https://github.com/linnoff88-dev/robo-cores3-lite/blob/main/IDEIAS-CORPOS.md" target="_blank" rel="noopener">IDEIAS-CORPOS.md</a>.</p>
+  <p class="sub" style="margin-top:18px">Suggested order: 5 → 2 → 3 or 1 → 4 or 6. Full text, with a drawing of each one, at <a href="https://github.com/linnoff88-dev/arckhe-robo-cores3-lite/blob/main/IDEIAS-CORPOS.md" target="_blank" rel="noopener">IDEIAS-CORPOS.md</a>.</p>
 </div></section>
 
 
@@ -283,7 +283,7 @@
   <div class="grid g3">
     <div class="card"><h3>🟨 M5Stack CoreS3 Lite</h3><p>ESP32-S3, 16 MB flash and 8 MB PSRAM; 2" screen (320 × 240) with touch; 0.3 MP GC0308 camera; two microphones; 1 W speaker; 200 mAh battery. 54 × 54 × 16.5 mm, 54 g.</p><p>R$ 256.55 at the official M5Stack AliExpress store, checked on 15/11/2026, excluding shipping and taxes. Note: the “CoreS3 SE” does not have a camera.</p></div>
     <div class="card"><h3>🖥️ Option B server</h3><p><code>servidor/servidor.py</code>, port 8770, Python standard library only. It listens on your home network (so the board can reach it) and only accepts requests with the password (token). The services it calls (Whisper and speech) run only on the same machine (127.0.0.1). Whisper large-v3 and the voice stay loaded during a conversation and unload automatically after 10 minutes of inactivity.</p></div>
-    <div class="card"><h3>🔁 Simple protocol</h3><p>HTTP, one request per turn. The main route, <code>/v1/conversa</code>, returns the reply in frames: what it heard, the holding phrase, and each text part with its 16 kHz WAV audio. The full description is in <a href="https://github.com/linnoff88-dev/robo-cores3-lite/blob/main/DEFINICAO.md" target="_blank" rel="noopener">DEFINICAO.md</a> (in Portuguese), section 11.</p></div>
+    <div class="card"><h3>🔁 Simple protocol</h3><p>HTTP, one request per turn. The main route, <code>/v1/conversa</code>, returns the reply in frames: what it heard, the holding phrase, and each text part with its 16 kHz WAV audio. The full description is in <a href="https://github.com/linnoff88-dev/arckhe-robo-cores3-lite/blob/main/DEFINICAO.md" target="_blank" rel="noopener">DEFINICAO.md</a> (in Portuguese), section 11.</p></div>
   </div>
 </div></section>
 
@@ -389,7 +389,7 @@ VOZ_REF=<span class="s">~/path/to/your-voice.wav</span></pre></div>
 <section id="numeros"><div class="wrap">
   <span class="chip">Numbers</span>
   <h2>Times measured on 15/11/2026</h2>
-  <p class="sub">In seconds, on the local brain, with the test recording. stt = transcription, llm = Claude, tts = speech; “warm” = models already loaded, “cold” = models out of memory. The full table is in <a href="https://github.com/linnoff88-dev/robo-cores3-lite/blob/main/servidor/MEDIDAS.md" target="_blank" rel="noopener">servidor/MEDIDAS.md</a> (in Portuguese).</p>
+  <p class="sub">In seconds, on the local brain, with the test recording. stt = transcription, llm = Claude, tts = speech; “warm” = models already loaded, “cold” = models out of memory. The full table is in <a href="https://github.com/linnoff88-dev/arckhe-robo-cores3-lite/blob/main/servidor/MEDIDAS.md" target="_blank" rel="noopener">servidor/MEDIDAS.md</a> (in Portuguese).</p>
   <div class="tbl"><table>
     <thead><tr><th>Test</th><th>Photo</th><th>stt</th><th>llm</th><th>tts</th><th>Total</th><th>1st sound</th></tr></thead>
     <tbody>
@@ -409,7 +409,7 @@ VOZ_REF=<span class="s">~/path/to/your-voice.wav</span></pre></div>
 <section id="roadmap"><div class="wrap">
   <span class="chip">Roadmap</span>
   <h2>Phases, each with completion criteria</h2>
-  <p class="sub">The full plan, including the command that checks each criterion, is in <a href="https://github.com/linnoff88-dev/robo-cores3-lite/blob/main/PLANO.md" target="_blank" rel="noopener">PLANO.md</a> (in Portuguese).</p>
+  <p class="sub">The full plan, including the command that checks each criterion, is in <a href="https://github.com/linnoff88-dev/arckhe-robo-cores3-lite/blob/main/PLANO.md" target="_blank" rel="noopener">PLANO.md</a> (in Portuguese).</p>
   <div class="phase"><div class="tag">F0</div><div class="d"><strong>Buy the board</strong><span>In progress: the CoreS3 Lite has not arrived yet.</span></div></div>
   <div class="phase"><div class="tag">F1 ✓</div><div class="d"><strong>Local server replies, with and without a photo</strong><span>Ready on 15/11/2026: all 10 criteria passed.</span></div></div>
   <div class="phase"><div class="tag">F1b ✓</div><div class="d"><strong>Cover the wait</strong><span>Ready: replies in parts, warming on touch, 32 holding phrases with no repeats.</span></div></div>

@@ -264,7 +264,7 @@
     <div class="card corpo"><img src="assets/corpos/giratoria.jpg" alt="Base giratória de dois servos com a CoreS3 Lite no topo" loading="lazy"><h3>5. Cabeça que vira para quem fala</h3><p>Dois servos: a placa acha o rosto e a base gira para olhar você. O primeiro passo mais barato e seguro.</p></div>
     <div class="card corpo"><img src="assets/corpos/jardim.jpg" alt="Carrinho de jardim com reservatório de água e a CoreS3 Lite num mastro" loading="lazy"><h3>6. Jardineiro de varanda</h3><p>“Rega o manjericêo.” A IA vê qual vaso está seco; o carrinho vai até ele e liga a bomba alguns segundos.</p></div>
   </div>
-  <p class="sub" style="margin-top:18px">Ordem sugerida: 5 → 2 → 3 ou 1 → 4 ou 6. Texto completo, com o desenho de cada um, em <a href="https://github.com/linnoff88-dev/robo-cores3-lite/blob/main/IDEIAS-CORPOS.md" target="_blank" rel="noopener">IDEIAS-CORPOS.md</a>.</p>
+  <p class="sub" style="margin-top:18px">Ordem sugerida: 5 → 2 → 3 ou 1 → 4 ou 6. Texto completo, com o desenho de cada um, em <a href="https://github.com/linnoff88-dev/arckhe-robo-cores3-lite/blob/main/IDEIAS-CORPOS.md" target="_blank" rel="noopener">IDEIAS-CORPOS.md</a>.</p>
 </div></section>
 
 
@@ -283,7 +283,7 @@
   <div class="grid g3">
     <div class="card"><h3>🟨 M5Stack CoreS3 Lite</h3><p>ESP32-S3, 16 MB de flash e 8 MB de PSRAM; tela de 2" (320 × 240) com toque; câmera GC0308 de 0,3 MP; dois microfones; alto-falante de 1 W; bateria de 200 mAh. 54 × 54 × 16,5 mm, 54 g.</p><p>R$ 256,55 na loja oficial M5Stack do AliExpress, lido em 15/11/2026, sem frete nem imposto. Atençêo: a "CoreS3 SE" nêo tem câmera.</p></div>
     <div class="card"><h3>🖥️ Servidor da opçêo B</h3><p><code>servidor/servidor.py</code>, porta 8770, só biblioteca padrêo do Python. Escuta na rede de casa (para a placa chegar nele) e só aceita pedido com a senha (token). Os serviços que ele chama (Whisper e voz) ficam só na própria máquina (127.0.0.1). Whisper large-v3 e a voz ficam carregados enquanto há conversa e saem sozinhos depois de 10 minutos parados.</p></div>
-    <div class="card"><h3>🔁 Protocolo simples</h3><p>HTTP, um pedido por turno. A rota principal, <code>/v1/conversa</code>, devolve a resposta em quadros: o que ouviu, a frase de espera, e cada parte do texto com o seu áudio WAV 16 kHz. A descriçêo completa está na <a href="https://github.com/linnoff88-dev/robo-cores3-lite/blob/main/DEFINICAO.md" target="_blank" rel="noopener">DEFINICAO.md</a>, seçêo 11.</p></div>
+    <div class="card"><h3>🔁 Protocolo simples</h3><p>HTTP, um pedido por turno. A rota principal, <code>/v1/conversa</code>, devolve a resposta em quadros: o que ouviu, a frase de espera, e cada parte do texto com o seu áudio WAV 16 kHz. A descriçêo completa está na <a href="https://github.com/linnoff88-dev/arckhe-robo-cores3-lite/blob/main/DEFINICAO.md" target="_blank" rel="noopener">DEFINICAO.md</a>, seçêo 11.</p></div>
   </div>
 </div></section>
 
@@ -389,7 +389,7 @@ VOZ_REF=<span class="s">~/caminho/para/sua-voz.wav</span></pre></div>
 <section id="numeros"><div class="wrap">
   <span class="chip">Números</span>
   <h2>Tempos medidos em 15/11/2026</h2>
-  <p class="sub">Em segundos, no cérebro local, com a gravaçêo de teste. stt = transcriçêo, llm = Claude, tts = voz; "quente" = modelos já carregados, "fria" = modelos fora da memória. Tabela completa em <a href="https://github.com/linnoff88-dev/robo-cores3-lite/blob/main/servidor/MEDIDAS.md" target="_blank" rel="noopener">servidor/MEDIDAS.md</a>.</p>
+  <p class="sub">Em segundos, no cérebro local, com a gravaçêo de teste. stt = transcriçêo, llm = Claude, tts = voz; "quente" = modelos já carregados, "fria" = modelos fora da memória. Tabela completa em <a href="https://github.com/linnoff88-dev/arckhe-robo-cores3-lite/blob/main/servidor/MEDIDAS.md" target="_blank" rel="noopener">servidor/MEDIDAS.md</a>.</p>
   <div class="tbl"><table>
     <thead><tr><th>Teste</th><th>Foto</th><th>stt</th><th>llm</th><th>tts</th><th>Total</th><th>1º som</th></tr></thead>
     <tbody>
@@ -409,7 +409,7 @@ VOZ_REF=<span class="s">~/caminho/para/sua-voz.wav</span></pre></div>
 <section id="roadmap"><div class="wrap">
   <span class="chip">Roadmap</span>
   <h2>As fases, cada uma com critério de pronto</h2>
-  <p class="sub">O plano completo, com o comando que confere cada critério, está no <a href="https://github.com/linnoff88-dev/robo-cores3-lite/blob/main/PLANO.md" target="_blank" rel="noopener">PLANO.md</a>.</p>
+  <p class="sub">O plano completo, com o comando que confere cada critério, está no <a href="https://github.com/linnoff88-dev/arckhe-robo-cores3-lite/blob/main/PLANO.md" target="_blank" rel="noopener">PLANO.md</a>.</p>
   <div class="phase"><div class="tag">F0</div><div class="d"><strong>Comprar a placa</strong><span>Em andamento: a CoreS3 Lite ainda nêo chegou.</span></div></div>
   <div class="phase"><div class="tag">F1 ✓</div><div class="d"><strong>Servidor local responde, com e sem foto</strong><span>Pronta em 15/11/2026: os 10 critérios passaram.</span></div></div>
   <div class="phase"><div class="tag">F1b ✓</div><div class="d"><strong>Amortecer a espera</strong><span>Pronta: resposta por partes, aquecer no toque, 32 frases de espera sem repetir.</span></div></div>
