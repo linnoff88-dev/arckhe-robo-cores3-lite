@@ -29,7 +29,7 @@ lives6: feito https://www.youtube.com/watch?v=ckhcNbClXNs
 |---|---|
 | NeiMaldaner/portal (ARCKHÉ AI) | `0d20e49` |
 | linnoff88-dev/ARCKHÉbuscas | `cb0147c` |
-| linnoff88-dev/ARCKHÉpro (ARCKHÉpro-mono, catálogo PRO) | `e625bad` |
+| linnoff88-dev/ARCKHÉ AI (ARCKHÉ AI-mono, catálogo PRO) | `e625bad` |
 
 - Card em `communityProjects` (badge Guia), topo de `projectUpdatesData`:
   "robo-cores3-lite — robô de mesa que conversa por voz, sem pagar API por pergunta".
