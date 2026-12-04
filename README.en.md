@@ -1,6 +1,6 @@
 # robo-cores3-lite
 
-[![Talking robot](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-robo-cores3-lite/guia/en/)
+[![Talking robot](https://linnoff88-dev.github.io/arckhe-robo-cores3-lite/guia/)](https://linnoff88-dev.github.io/arckhe-robo-cores3-lite/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
