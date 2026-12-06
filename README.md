@@ -75,7 +75,7 @@ Legenda: 🧠 sessão com o Nei · ⚙️ comando/script · 🤖 `claude -p`
 | 13 | Visão: foto e poucos quadros | [PLANO.md](PLANO.md), fase F4 | 🧠 | — |
 | 14 | Guia PT/EN/ES em `guia/` (skill `projetos-landing-guia`, tradução pelo `arckhe-traduz`, revisor independente) | `guia/index.html`, `guia/en/`, `guia/es/` | 🧠 + 🤖 | sim (15/11/2026) |
 | 15 | Publicar: push no `main`; o GitHub Pages sai pelo Actions | `git push` → https://linnoff88-dev.github.io/arckhe-robo-cores3-lite/guia/ | ⚙️ | sim |
-| 16 | Portal https://linnoff88-dev.github.io/arckhe-robo-cores3-lite, arckhebuscas e catálogo PRO | skill `atualiza-portal` | 🧠 | sim — [PUBLICACAO.md](PUBLICACAO.md) |
+| 16 | Portal https://linnoff88-dev.github.io/arckhe-robo-cores3-lite,/ arckhebuscas e catálogo PRO | skill `atualiza-portal` | 🧠 | sim — [PUBLICACAO.md](PUBLICACAO.md) |
 | 17 | Tópico no grupo ARCKHÉ AI.ROBOT do Telegram + MENU | skill `postar-telegram` | 🧠 | sim — [PUBLICACAO.md](PUBLICACAO.md) |
 | 18 | Vídeo no canal lives6 e no guia | outro agente; marca `<!-- VIDEO: -->` no guia | 🧠 | sim (15/11/2026) — [lives6](https://www.youtube.com/watch?v=ckhcNbClXNs) |
 
